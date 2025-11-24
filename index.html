@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- aca arranca el form de logueo-->
+    <div class="login-container" id="loginBox"><div>         
+ 
+   </div>
+<h2>Ingreso</h2>
+<form id="loginForm"> 
+<!-- informacion usuario-->
+    <div class="form-group">
+        <label for="usuarioLogin">Usuario</label>
+        <input type="text" id="usuarioLogin" name="usuarioLogin">
+    </div>
+<!-- informacion contraseña-->
+    <div class="form-group">
+    <label for="passwordLogin">Contraseña</label>
+    <input type="password" id="passwordLogin" name="passwordLogin">
+    </div>
+<p id="mensajeError" style="color: red; margin-bottom: 15px;"></p>
+    <button type="submit">Ingresar</button>
+</form>
+<!-- este botón NO envía formulario, solo cambia de pantalla -->
+<button id="crearCuentaBtn" type="button">Crear Usuario</button>
+
+    </div>
+            
+<div class="login-container" id="registerBox" style="display:none;">
+    <h2>Crear Usuario</h2>
+
+    <form id="registerform">
+        <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre">
+        </div>
+
+        <div class="form-group">
+            <label for="apellido">Apellido</label>
+            <input type="text" id="apellido" name="apellido">
+        </div>
+        <div class="form-group">
+            <label for="edad">Edad</label>
+            <input type="number" id="edad" name="edad">
+        </div>
+
+        <div class="form-group">
+            <label for="nuevoPassword">Contraseña</label>
+            <input type="password" id="nuevoPassword" name="nuevoPassword">
+        </div>
+
+    <button type="submit">Ingresar</button>
+    
+    <p id="mensajeError" style="color: red; margin-top: 10px;"></p>
+</form>
+
+        <button type="submit">Crear cuenta</button>
+    </form>
+    <button id="volverLoginBtn" type="button">Volver al login</button>
+</div>
+    </body>
+    <script src="script.js"></script>
+</html>
